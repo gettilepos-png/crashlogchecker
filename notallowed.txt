@@ -14,3 +14,9 @@ xtoxray
 Xray
 X ray
 X_ray
+anubisplus
+glassclient
+kozyclient
+krloader
+sixtyseven_loader
+soberclient
